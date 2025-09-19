@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Nav Bar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+    }
+
+    nav {
+      background-color: #583150;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+    }
+
+    .logo img {
+      height: 130px;
+    }
+
+    .nav-center {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .nav-center a {
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: bold;
+      padding: 6px 12px;
+      transition: background-color 0.3s;
+      border-radius: 4px;
+    }
+
+    .nav-center a:hover,
+    .nav-center a:active {
+      background-color: yellow;
+      color: #583150;
+    }
+
+    .search-account {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .search-box {
+      position: relative;
+      background-color: #ccc;
+      border-radius: 4px;
+      padding: 5px 10px;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box input {
+      border: none;
+      background: transparent;
+      color: #333;
+      padding: 5px;
+      outline: none;
+      width: 120px;
+    }
+
+    .search-box span {
+      font-size: 18px;
+      margin-left: auto;
+      color: #333;
+    }
+
+    .account-icon {
+      width: 30px;
+      height: 30px;
+      cursor: pointer;
+    }
+
+    .account-icon:hover {
+      filter: brightness(1.2);
+    }
+    /* Tablet view (768px and below) */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .nav-center {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 15px;
+  }
+
+  .search-account {
+    margin-top: 10px;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .search-box input {
+    width: 100px;
+  }
+}
+
+/* Mobile view (480px and below) */
+@media (max-width: 480px) {
+  nav {
+    padding: 10px;
+  }
+
+  .logo img {
+    height: 30px;
+  }
+
+  .nav-center {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .search-account {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .search-box input {
+    width: 80px;
+  }
+
+  .account-icon {
+    width: 25px;
+    height: 25px;
+  }
+}
+.footer {
+  background-color: #583150;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-column {
+  flex: 1 1 200px;
+  min-width: 200px;
+}
+
+.footer-column h3 {
+  margin-bottom: 15px;
+  font-size: 25px;
+  border-bottom: 1px solid #fff;
+  padding-bottom: 5px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  font-size: 20px;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+.contact-info .icon {
+  width: 40px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.contact-info {
+font-size: 18px;  
+line-height: 1.5;
+}
+.footer-line {
+  border: none;
+  border-top: 1px solid #fff;
+  margin: 30px 0;
+}
+
+.footer-bottom {
+  display: flex;
+  font-size: 18px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.social-icons .icon {
+  width: 40px;
+  margin-left: 12px;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+.bridal-banner {
+  background-color: #E877CF;
+  color: #fff;
+  height: 55vh; /* Full viewport height */
+  overflow: hidden;
+}
+
+.banner-content {
+  display: flex;
+  height: 100%;
+}
+
+.banner-text {
+  flex: 1;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.banner-text h1 {
+  font-size: 36px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.banner-text p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+.quote-btn {
+  background-color: #583150;
+  color: #fff;
+  padding: 6px 12px;        /* Smaller padding */
+  font-size: 20px;          /* Slightly smaller text */
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;     /* Shrinks to content */
+  align-items: center;
+  justify-content: center;
+  max-width: 150px;         /* Optional: restrict length */
+  white-space: nowrap;
+  transition: background 0.3s ease;
+}
+
+.quote-btn:hover {
+  background-color: #3e2138;
+}
+.banner-image {
+  flex: 1;
+  height: 100%;
+}
+
+.banner-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 1024px) {
+  .banner-text h1 {
+    font-size: 30px;
+  }
+
+  .banner-text p {
+    font-size: 16px;
+  }
+
+  .quote-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner-content {
+    flex-direction: column;
+  }
+
+  .banner-text {
+    padding: 40px 20px;
+    text-align: center;
+    align-items: center;
+  }
+
+  .banner-image {
+    height: 300px;
+  }
+
+  .banner-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .quote-btn {
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-text h1 {
+    font-size: 24px;
+  }
+
+  .banner-text p {
+    font-size: 14px;
+  }
+
+  .quote-btn {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+} 
+.service-grid {
+  background-color: #5dd0df; /* Blue background */
+  color: #000;               /* Black text */
+  position: relative;
+  right: -100px;              /* Slight right shift */
+  width: calc(100% + 30px);
+  box-sizing: border-box;
+}
+
+.card-row {
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  flex: 1;
+  height: 400px;
+  border: 3px solid #222;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.text-card {
+  flex-direction: column;
+}
+
+.text-card h3 {
+  font-size: 26px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.book-btn {
+  background-color: #ccc;       /* Grey background */
+  color: #000;                  /* Black text */
+  border: none;
+  padding: 8px 16px;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 10px;
+  border-radius: 4px;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #bbb;
+}
+
+.image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.small-line {
+  width: 40px;
+  border: 1px solid #000;
+  margin-bottom: 10px;
+}
+@media (max-width: 1024px) {
+  .card {
+    height: 350px;
+  }
+
+  .text-card h3 {
+    font-size: 22px;
+  }
+
+  .book-btn {
+    font-size: 18px;
+    padding: 6px 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .service-grid {
+    right: 0;
+    width: 100%;
+  }
+
+  .card-row {
+    flex-direction: column;
+  }
+
+  .card {
+    height: 300px;
+  }
+
+  .text-card h3 {
+    font-size: 20px;
+  }
+
+  .book-btn {
+    font-size: 16px;
+    padding: 6px 12px;
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    height: 250px;
+  }
+
+  .text-card h3 {
+    font-size: 18px;
+  }
+
+  .book-btn {
+    font-size: 14px;
+    padding: 5px 10px;
+  }
+
+  .small-line {
+    width: 30px;
+  }
+}
+.why-choose-us {
+  background-color: #E877CF;
+  color: #000;
+  padding: 40px 20px;
+  border-radius: 20px;
+  max-width: 1350px;
+  margin: 40px auto;
+}
+
+.choose-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.choose-image {
+  flex: 1 1 40%;
+  height: 120%;
+}
+
+.choose-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px 0 0 20px;
+}
+
+.choose-content {
+  flex: 1 1 60%;
+  padding: 20px 30px;
+  text-align: left;
+}
+
+.choose-content h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.choose-content ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  font-size: 22px;
+  line-height: 1.6;
+}
+@media (max-width: 1024px) {
+  .choose-content h2 {
+    font-size: 28px;
+  }
+
+  .choose-content ul {
+    font-size: 20px;
+  }
+
+  .choose-image {
+    flex: 1 1 100%;
+    height: auto;
+  }
+
+  .choose-image img {
+    border-radius: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .choose-container {
+    flex-direction: column;
+  }
+
+  .choose-content {
+    flex: 1 1 100%;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .choose-content h2 {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+
+  .choose-content ul {
+    font-size: 18px;
+    padding-left: 0;
+    list-style-position: inside;
+  }
+
+  .choose-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 480px) {
+  .why-choose-us {
+    padding: 30px 15px;
+    border-radius: 16px;
+  }
+
+  .choose-content h2 {
+    font-size: 20px;
+  }
+
+  .choose-content ul {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
+.bridal-packages {
+  background-color: #fff;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.package-wrapper {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+}
+
+.side-image {
+  flex: 1;
+  height: auto;
+}
+
+.side-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.package-container {
+  flex: 2;
+  background-color: #fff;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+}
+
+.package-card {
+  background-color: #ADD8E6; /* Light blue */
+  color: #000;
+  padding: 20px;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.package-card h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.package-card p {
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.white-line {
+  border: none;
+  border-top: 1px solid #fff;
+  margin: 10px 0;
+}
+
+.book-btn {
+  background-color: #ccc;
+  color: #000;
+  padding: 8px 16px;
+  font-size: 21px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 4px;
+  display: inline-block;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #bbb;
+}
+.package-details p {
+  color: #fff;
+  font-weight: bold;
+}
+@media (max-width: 1024px) {
+  .package-card h3 {
+    font-size: 22px;
+  }
+
+  .package-card p {
+    font-size: 18px;
+  }
+
+  .book-btn {
+    font-size: 18px;
+    padding: 6px 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .package-wrapper {
+    flex-direction: column;
+  }
+
+  .side-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .side-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  .package-container {
+    padding: 20px;
+  }
+
+  .package-card {
+    padding: 16px;
+  }
+
+  .package-card h3 {
+    font-size: 20px;
+  }
+
+  .package-card p {
+    font-size: 16px;
+  }
+
+  .book-btn {
+    font-size: 16px;
+    padding: 6px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bridal-packages {
+    padding: 30px 15px;
+  }
+
+  .package-card h3 {
+    font-size: 18px;
+  }
+
+  .package-card p {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .book-btn {
+    font-size: 14px;
+    padding: 5px 10px;
+  }
+
+  .white-line {
+    margin: 8px 0;
+  }
+}
+.testimonial-section {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+  background-color: #fff;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  background-color: #fff;
+  color: #000;
+  border: 2px solid #000;
+  border-radius: 16px;
+  padding: 20px;
+  box-sizing: border-box;
+  width: 300px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.center-card {
+  text-align: center;
+}
+
+.center-card h2 {
+  font-size: 39px;
+  margin-bottom: 10px;
+}
+
+.stars {
+  color: gold;
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.center-card p {
+  font-size: 26px;
+  line-height: 1.5;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.avatar {
+  background-color: #007BFF;
+  color: #fff;
+  font-weight: bold;
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.profile-info {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.review-text {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1.5;
+}
+ </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+
+    <div class="nav-center">
+      <a href="home.html">Home</a>
+      <a href="ser.html">Services</a>
+      <a href="port.html">Portfolio</a>
+      <a href="about.html">About Us</a>
+      <a href="cont.html">Contact</a>
+    </div>
+
+    <div class="search-account">
+      <div class="search-box">
+        <input type="text" placeholder="SEARCH">
+        <span>🔍</span>
+      </div>
+      <a href="acc.html">
+        <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="Account" class="account-icon">
+      </a>
+    </div>
+  </nav>
+
+  <section class="bridal-banner">
+  <div class="banner-content">
+    <div class="banner-text">
+      <h1>Quality Bridal Makeup &<br>Hair Styling Services</h1>
+      <p>Certified Professionals To Cater Your Bridal Makeup & Hairstyling Needs</p>
+      <a href="bridal.html" class="quote-btn">Request Quote &gt;</a>
+    </div>
+    <div class="banner-image">
+      <img src="hban.png" alt="Bridal Makeup" />
+    </div>
+  </div>
+</section>
+
+<section class="service-grid">
+  <!-- Row 1 -->
+  <div class="card-row">
+    <div class="card text-card">
+      <hr class="small-line"><br><br>
+      <h3>BRIDAL<br>MAKEUP</h3><br><br>
+      <a href="bridal.html" class="book-btn">BOOK NOW</a>
+    </div>
+    <div class="card image-card">
+      <img src="hp1.jpeg" alt="Bridal Makeup">
+    </div>
+    <div class="card text-card">
+      <hr class="small-line"><br><br>
+      <h3>PARTY<br>MAKEUP</h3><br><br>
+      <a href="book.html" class="book-btn">BOOK NOW</a>
+    </div>
+    <div class="card image-card">
+      <img src="hp2.jpg" alt="Party Makeup">
+    </div>
+  </div>
+
+  <!-- Row 2 -->
+  <div class="card-row">
+    <div class="card image-card">
+      <img src="hp3.jpg" alt="Hair Styling">
+    </div>
+    <div class="card text-card">
+      <hr class="small-line"><br><br>
+      <h3>HAIR<br>STYLING</h3><br><br>
+      <a href="bridal.html" class="book-btn">BOOK NOW</a>
+    </div>
+    <div class="card image-card">
+      <img src="hp4.jpg" alt="Saree Draping">
+    </div>
+    <div class="card text-card">
+      <hr class="small-line"><br><br>
+      <h3>SAREE<br>DRAPING</h3><br><br>
+      <a href="bridal.html" class="book-btn">BOOK NOW</a>
+    </div>
+  </div>
+</section>
+
+<section class="why-choose-us">
+  <div class="choose-container">
+    <div class="choose-image">
+      <img src="wh1.png" alt="Why Choose Us">
+    </div>
+    <div class="choose-content">
+      <h2>Why Choose Us?</h2>
+      <ul>
+        <li>Industry Standard Quality Products</li>
+        <li>Bridal Makeup And Hairstyling Services Provided By Friendly Certified Professionals With Advanced Techniques</li>
+        <li>Certified Bridal Makeup And Hairstyling Professionals At Affordable Budgets</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bridal-packages">
+  <div class="package-wrapper">
+    <!-- Left Image -->
+    <div class="side-image">
+      <img src="hc1.png" alt="Bridal Left">
+    </div>
+
+    <!-- Center Container -->
+    <div class="package-container">
+      <!-- Luxury Package -->
+      <div class="package-card">
+        <h3>Bridal Makeup Luxury<br>Package</h3>
+        <p>Indulge In Bridal Elegance: Experience Our Luxury Makeup<br>Package</p>
+        <hr class="white-line">
+        <div class="package-details">
+  <p>8 hr<br>Rs 25000 Negotiable</p>
+</div>
+
+        <a href="bridal.html" class="book-btn">Request To Book</a>
+      </div>
+
+      <!-- Premium Package -->
+      <div class="package-card">
+        <h3>Bridal Makeup Premium<br>Package</h3>
+        <p>Indulge In Bridal Elegance: Experience Our Luxury Makeup<br>Package</p>
+        <hr class="white-line">
+       <div class="package-details">
+  <p>6 hr<br>Rs 20000 Negotiable</p>
+</div>
+        <a href="bridal.html" class="book-btn">Request To Book</a>
+      </div>
+    </div>
+
+    <!-- Right Image -->
+    <div class="side-image">
+      <img src="hc2.png" alt="Bridal Right">
+    </div>
+  </div>
+</section>
+
+<section class="testimonial-section">
+  <div class="testimonial-card center-card">
+    <h2>4.7</h2>
+    <div class="stars">★ ★ ★ ★ ★</div>
+    <p>
+      Google Over all<br>
+      Rating<br><br>
+      Booking Myna
+    </p>
+  </div>
+
+  <div class="testimonial-card profile-card">
+    <div class="profile-header">
+      <div class="avatar">M</div>
+      <div class="profile-info">
+        <strong>Manoj Ponda</strong><br>
+        <span class="stars">★ ★ ★ ★ ★</span>
+      </div>
+    </div>
+    <p class="review-text">
+      Very quick Response With<br>
+      Good Artist
+    </p>
+  </div>
+
+  <div class="testimonial-card profile-card">
+    <div class="profile-header">
+      <div class="avatar">S</div>
+      <div class="profile-info">
+        <strong>Shanvi Sharav</strong><br>
+        <span class="stars">★ ★ ★ ★ ★</span>
+      </div>
+    </div>
+    <p class="review-text">
+      Very quick Response With<br>
+      Good Artist
+    </p>
+  </div>
+</section>
+
+
+</body>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="ser.html">Services</a></li>
+        <li><a href="port.html">Portfolio</a></li>
+        <li><a href="cont.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Service</h3>
+      <ul>
+        <li><a href="#">Mission</a></li>
+        <li><a href="#">Integration</a></li>
+        <li><a href="#">Feature</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Industries</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Other Links</h3>
+      <ul>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Testimonials</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Cancellation and Refund</a></li>
+        <li><a href="#">Term of Service</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column contact-info">
+      <h3>Contact Info</h3>
+      <p><img src="loc.png" alt="Location" class="icon"> 8-2-686/DR/9, Banjara Hills, Hyderabad<br>Telangana 500034</p>
+      <p><img src="pho.png" alt="Phone" class="icon"> +91-869-011-0011</p>
+      <p><img src="mail.png" alt="mail" class="icon">bookingmyna@gmail.com</a></p>
+    </div>
+  </div>
+
+  <hr class="footer-line">
+
+  <div class="footer-bottom">
+    <p class="copyright">© 2008–2025 Makeover Booking Service. All Rights Reserved</p>
+    <div class="social-icons">
+      <img src="in.png" alt="Instagram" class="icon">
+      <img src="tw.png" alt="Twitter" class="icon">
+      <img src="xtw.png" alt="X" class="icon">
+      <img src="fac.png" alt="Facebook" class="icon">
+    </div>
+  </div>
+</footer>
+</html>

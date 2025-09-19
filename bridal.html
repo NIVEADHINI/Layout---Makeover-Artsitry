@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Nav Bar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+    }
+
+    nav {
+      background-color: #583150;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+    }
+
+    .logo img {
+      height: 130px;
+    }
+
+    .nav-center {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .nav-center a {
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: bold;
+      padding: 6px 12px;
+      transition: background-color 0.3s;
+      border-radius: 4px;
+    }
+
+    .nav-center a:hover,
+    .nav-center a:active {
+      background-color: yellow;
+      color: #583150;
+    }
+
+    .search-account {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .search-box {
+      position: relative;
+      background-color: #ccc;
+      border-radius: 4px;
+      padding: 5px 10px;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box input {
+      border: none;
+      background: transparent;
+      color: #333;
+      padding: 5px;
+      outline: none;
+      width: 120px;
+    }
+
+    .search-box span {
+      font-size: 18px;
+      margin-left: auto;
+      color: #333;
+    }
+
+    .account-icon {
+      width: 30px;
+      height: 30px;
+      cursor: pointer;
+    }
+
+    .account-icon:hover {
+      filter: brightness(1.2);
+    }
+    /* Tablet view (768px and below) */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .nav-center {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 15px;
+  }
+
+  .search-account {
+    margin-top: 10px;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .search-box input {
+    width: 100px;
+  }
+}
+
+/* Mobile view (480px and below) */
+@media (max-width: 480px) {
+  nav {
+    padding: 10px;
+  }
+
+  .logo img {
+    height: 30px;
+  }
+
+  .nav-center {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .search-account {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .search-box input {
+    width: 80px;
+  }
+
+  .account-icon {
+    width: 25px;
+    height: 25px;
+  }
+}
+.footer {
+  background-color: #583150;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-column {
+  flex: 1 1 200px;
+  min-width: 200px;
+}
+
+.footer-column h3 {
+  margin-bottom: 15px;
+  font-size: 25px;
+  border-bottom: 1px solid #fff;
+  padding-bottom: 5px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  font-size: 20px;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+.contact-info .icon {
+  width: 40px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.contact-info {
+font-size: 18px;  
+line-height: 1.5;
+}
+.footer-line {
+  border: none;
+  border-top: 1px solid #fff;
+  margin: 30px 0;
+}
+
+.footer-bottom {
+  display: flex;
+  font-size: 18px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.social-icons .icon {
+  width: 40px;
+  margin-left: 12px;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f5f5f5;
+      color: #000;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      background: #fff;
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 30px;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+
+    .menu-item {
+      font-size: 18px;
+      cursor: pointer;
+      position: relative;
+      padding-bottom: 5px;
+    }
+
+    .menu-item:hover::after,
+    .menu-item.active::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background-color: #583150;
+    }
+
+    .block {
+      display: none;
+      text-align: left;
+    }
+
+    .block.active {
+      display: block;
+    }
+
+    .package-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 30px 0;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .package-row img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .package-info {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .package-info h3 {
+      margin: 0 0 10px;
+      font-size: 22px;
+    }
+
+    .package-info p {
+      margin: 5px 0;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #583150;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    hr {
+      border: 1px solid black;
+    }
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+
+    <div class="nav-center">
+      <a href="home.html">Home</a>
+      <a href="ser.html">Services</a>
+      <a href="port.html">Portfolio</a>
+      <a href="about.html">About Us</a>
+      <a href="cont.html">Contact</a>
+    </div>
+
+    <div class="search-account">
+      <div class="search-box">
+        <input type="text" placeholder="SEARCH">
+        <span>🔍</span>
+      </div>
+      <a href="acc.html">
+        <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="Account" class="account-icon">
+      </a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>BRIDAL PACKAGE</h1>
+
+    <nav class="menu">
+      <span class="menu-item active" onclick="showBlock('all', this)">ALL SERVICE</span>
+      <span class="menu-item" onclick="showBlock('bridal', this)">BRIDAL PACKAGE</span>
+      <span class="menu-item" onclick="showBlock('party', this)">PARTY MAKEUP PACKAGE</span>
+      <span class="menu-item" onclick="showBlock('saree', this)">SAREE DRAPING</span>
+      <span class="menu-item" onclick="showBlock('hair', this)">HAIRSTYLING</span>
+    </nav>
+
+    <!-- Template for all blocks -->
+    <div id="all" class="block active"></div>
+    <div id="bridal" class="block"></div>
+    <div id="party" class="block"></div>
+    <div id="saree" class="block"></div>
+    <div id="hair" class="block"></div>
+  </div>
+
+  <script>
+  const packageData = {
+    all: [
+      {
+        title: "Bridal Makeup Luxury Package",
+        description: "Indulge In Bridal Elegance: Experience Our Luxury Makeup Package!",
+        duration: "8 Hr",
+        price: "Rs 25000 Negotiable",
+        image: "as1.webp"
+      },
+      {
+        title: "Bridal Makeup Premium Package",
+        description: "Unleash Your Bridal Beauty: Experience The Premium Makeup Package!",
+        duration: "6 Hr",
+        price: "Rs 18000 Negotiable",
+        image: "as2.png"
+      },
+      {
+        title: "Basic Bridal Makeup Package",
+        description: "Simply Beautiful: Discover Our Basic Bridal Makeup Package!",
+        duration: "2 Hr",
+        price: "Rs 12000 Negotiable",
+        image: "as3.jpeg"
+      }
+    ],
+    bridal: [
+      {
+        title: "Bridal Glow Package",
+        description: "Radiate elegance with our exclusive bridal glow treatment.",
+        duration: "7 Hr",
+        price: "Rs 22000 Negotiable",
+        image: "bp1.jpg"
+      },
+      {
+        title: "Royal Bridal Package",
+        description: "Feel like royalty with our full bridal styling experience.",
+        duration: "9 Hr",
+        price: "Rs 30000 Negotiable",
+        image: "bp2.jpg"
+      },
+      {
+        title: "Classic Bridal Package",
+        description: "Timeless beauty for your special day.",
+        duration: "5 Hr",
+        price: "Rs 15000 Negotiable",
+        image: "bp3.jpg"
+      }
+    ],
+    party: [
+      {
+        title: "Evening Glam Package",
+        description: "Perfect for parties and receptions.",
+        duration: "3 Hr",
+        price: "Rs 8000 Negotiable",
+        image: "hp2.jpg"
+      },
+      {
+        title: "Festive Sparkle Package",
+        description: "Add sparkle to your festive look.",
+        duration: "2 Hr",
+        price: "Rs 6000 Negotiable",
+        image: "p3.png"
+      },
+      {
+        title: "Cocktail Chic Package",
+        description: "Stylish and bold makeup for cocktail events.",
+        duration: "4 Hr",
+        price: "Rs 10000 Negotiable",
+        image: "p13.jpg"
+      }
+    ],
+    saree: [
+      {
+        title: "Traditional Saree Draping",
+        description: "Elegant draping for weddings and ceremonies.",
+        duration: "1 Hr",
+        price: "Rs 3000 Negotiable",
+        image: "sd1.jpg"
+      },
+      {
+        title: "Modern Saree Draping",
+        description: "Contemporary styles for modern events.",
+        duration: "1 Hr",
+        price: "Rs 3500 Negotiable",
+        image: "sd2.jpg"
+      },
+      {
+        title: "Fusion Saree Draping",
+        description: "Blend of tradition and trend.",
+        duration: "1 Hr",
+        price: "Rs 4000 Negotiable",
+        image: "hp4.jpg"
+      }
+    ],
+    hair: [
+      {
+        title: "Bridal Hairstyling",
+        description: "Intricate styles for your big day.",
+        duration: "2 Hr",
+        price: "Rs 5000 Negotiable",
+        image: "hs1.jpg"
+      },
+      {
+        title: "Party Hairstyling",
+        description: "Trendy looks for any celebration.",
+        duration: "1.5 Hr",
+        price: "Rs 4000 Negotiable",
+        image: "hs2.jpg"
+      },
+      {
+        title: "Casual Hairstyling",
+        description: "Simple and elegant everyday styles.",
+        duration: "1 Hr",
+        price: "Rs 3000 Negotiable",
+        image: "hs3.jpg"
+      }
+    ]
+  };
+
+  const sections = Object.keys(packageData);
+
+  sections.forEach(id => {
+    const block = document.getElementById(id);
+    packageData[id].forEach(pkg => {
+      block.innerHTML += `
+        <hr />
+        <div class="package-row">
+          <img src="${pkg.image}" alt="${pkg.title}" />
+          <div class="package-info">
+            <h3>${pkg.title}</h3>
+            <p>${pkg.description}</p>
+            <p>⏱ ${pkg.duration}</p>
+            <p>💰 ${pkg.price}</p>
+          </div>
+          <button onclick="location.href='check.html'">Book Now</button>
+        </div>
+      `;
+    });
+  });
+
+  function showBlock(id, element) {
+    document.querySelectorAll('.block').forEach(block => block.classList.remove('active'));
+    document.querySelectorAll('.menu-item').forEach(item => item.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    element.classList.add('active');
+  }
+</script>
+
+
+
+
+
+
+</body>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="ser.html">Services</a></li>
+        <li><a href="port.html">Portfolio</a></li>
+        <li><a href="cont.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Service</h3>
+      <ul>
+        <li><a href="#">Mission</a></li>
+        <li><a href="#">Integration</a></li>
+        <li><a href="#">Feature</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Industries</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Other Links</h3>
+      <ul>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Testimonials</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Cancellation and Refund</a></li>
+        <li><a href="#">Term of Service</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column contact-info">
+      <h3>Contact Info</h3>
+      <p><img src="loc.png" alt="Location" class="icon"> 8-2-686/DR/9, Banjara Hills, Hyderabad<br>Telangana 500034</p>
+      <p><img src="pho.png" alt="Phone" class="icon"> +91-869-011-0011</p>
+      <p><img src="mail.png" alt="mail" class="icon">bookingmyna@gmail.com</a></p>
+    </div>
+  </div>
+
+  <hr class="footer-line">
+
+  <div class="footer-bottom">
+    <p class="copyright">© 2008–2025 Makeover Booking Service. All Rights Reserved</p>
+    <div class="social-icons">
+      <img src="in.png" alt="Instagram" class="icon">
+      <img src="tw.png" alt="Twitter" class="icon">
+      <img src="xtw.png" alt="X" class="icon">
+      <img src="fac.png" alt="Facebook" class="icon">
+    </div>
+  </div>
+</footer>
+</html>
